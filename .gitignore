@@ -1,0 +1,38 @@
+# Quartus generated files
+db/
+incremental_db/
+output_files/
+*.qws
+*.qsf
+*.qpf
+*.bak
+*.rpt
+*.pin
+*.sof
+*.pof
+*.elf
+*.objdump
+
+# Platform Designer generated
+*/synthesis/
+*/simulation/
+*.sopcinfo
+*.qip
+*.tcl
+
+# Eclipse workspace
+workspace/
+.metadata/
+*/Debug/
+*/Release/
+
+# System binaries
+software/*/Debug/
+software/*/Release/
+*.axf
+*.bin
+
+# Temporary files
+~$
+*.log
+*.htm
